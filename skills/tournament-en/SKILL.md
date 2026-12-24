@@ -1,6 +1,7 @@
 ---
 name: tournament-en
-description: Pairwise tournament of options. When there are many options and the user cannot pick one, this skill builds a one-off page that shows two options side by side; the user clicks or presses an arrow key for the better one until a winner emerges, and gets a final ranking plus a JSON result for the agent. Works for anything that can be shown: text (names, slogans, headlines), images, HTML and CSS (logos, buttons, animations), code snippets. Use when the user says "let's run a tournament", "pairwise", "head to head", "I can't choose", "help me pick from these", "/tournament", or when there are more than five options and the user hesitates. Not for one or two options (ask in chat) and not for scoring on a scale or labeling data.
+description: >-
+  Pairwise tournament of options. When there are many options and the user cannot pick one, this skill builds a one-off page that shows two options side by side; the user clicks or presses an arrow key for the better one until a winner emerges, and gets a final ranking plus a JSON result for the agent. Works for anything that can be shown: text (names, slogans, headlines), images, HTML and CSS (logos, buttons, animations), code snippets. Use when the user says "let's run a tournament", "pairwise", "head to head", "I can't choose", "help me pick from these", "/tournament", or when there are more than five options and the user hesitates. Not for one or two options (ask in chat) and not for scoring on a scale or labeling data.
 ---
 
 # Tournament
