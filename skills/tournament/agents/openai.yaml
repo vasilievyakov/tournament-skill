@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tournament (RU)"
+  short_description: "Pairwise tournament to pick the best option"
+  default_prompt: "Use $tournament to run a pairwise tournament over these options."
